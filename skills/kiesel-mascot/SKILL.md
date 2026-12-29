@@ -5,7 +5,7 @@ description: Adds the Kiesel mascot to a React/Next.js + Tailwind app as an open
 
 # Kiesel mascot
 
-Kiesel is the shared mascot for the Pāṭha, Tanken and MapPoster apps: a smooth pebble with two eyes and a small mouth. It is drawn as flat shapes in the app's ink and paper colours. Its expression comes from the face alone — there is no limb, no accessory, nothing beyond the pebble and its mood.
+Kiesel is the shared mascot for the Pāṭha, Tanken, MapPoster and future apps: a smooth pebble with two eyes and a small mouth. It is drawn as flat shapes in the app's ink and paper colours. Its expression comes from the face alone — there is no limb, no accessory, nothing beyond the pebble and its mood.
 
 This skill adds Kiesel as an **opening screen** (an "Intro"): a modal dialog that covers the app on load. It shows Kiesel bouncing, a line in Kiesel's voice about what the app does, and the app's name at the bottom. The visitor presses **Start** to enter. This is the implementation shipped in [MapPoster](https://mapposter.amodmulay.com/); use the same pattern for every app in the family so Kiesel behaves identically everywhere.
 
